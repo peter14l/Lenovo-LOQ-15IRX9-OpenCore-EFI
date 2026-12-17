@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lenovo LOQ 15IRX9 · OpenCore EFI</title>
+<meta name="description" content="Ready-to-use OpenCore EFI for the Lenovo LOQ 15IRX9 / 15IAX9. Wi-Fi, Bluetooth, iGPU acceleration, audio and more — all working.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navigation -->
+<nav class="nav" id="nav">
+  <div class="nav-inner container">
+    <a href="#" class="nav-logo">LOQ<span>EFI</span></a>
+    <div class="nav-links" id="navLinks">
+      <a href="#specs">Specs</a>
+      <a href="#status">What Works</a>
+      <a href="#contents">Contents</a>
+      <a href="#install">Install</a>
+      <a href="#download">Download</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Hero -->
+<header class="hero" id="hero">
+  <div class="hero-inner container">
+    <div class="hero-badge">OpenCore · Hackintosh</div>
+    <h1 class="hero-title">
+      Lenovo <span class="gradient-text">LOQ 15IRX9 / 15IAX9</span><br>
+      OpenCore EFI
+    </h1>
+    <p class="hero-sub">Wi-Fi, Bluetooth, iGPU acceleration, audio and more — ready to use. Built for macOS on the LOQ 15IRX9.</p>
+    <div class="hero-cta">
+      <a href="#download" class="btn btn-primary">Download EFI</a>
+      <a href="https://github.com/peter14l/Lenovo-LOQ-15IRX9-OpenCore-EFI" class="btn btn-outline">View on GitHub</a>
+    </div>
+    <div class="hero-chip-row">
+      <div class="chip"><span class="chip-dot"></span>iGPU acceleration</div>
+      <div class="chip"><span class="chip-dot"></span>Wi-Fi + BT</div>
+      <div class="chip"><span class="chip-dot"></span>Audio</div>
+      <div class="chip"><span class="chip-dot"></span>Ethernet</div>
+    </div>
+  </div>
+  <div class="hero-glow"></div>
+</header>
+
+<!-- Specs -->
+<section class="section" id="specs">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="section-title">Hardware <span class="accent">specs</span></h2>
+      <p class="section-sub">Detected on this LOQ 15IRX9 / 15IAX9 (83GS).</p>
+    </div>
+    <div class="spec-grid" id="specGrid">
+      <!-- populated by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- Status -->
+<section class="section section-alt" id="status">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="section-title">What <span class="accent">works</span></h2>
+      <p class="section-sub">Verified working components on this build.</p>
+    </div>
+    <div class="status-grid" id="statusGrid">
+      <!-- populated by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- Contents -->
+<section class="section" id="contents">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="section-title">EFI <span class="accent">contents</span></h2>
+      <p class="section-sub">Kexts, ACPI, drivers and resources included.</p>
+    </div>
+    <div class="tree-wrap">
+      <pre class="tree" id="efiTree"><code></code></pre>
+    </div>
+  </div>
+</section>
+
+<!-- Install -->
+<section class="section section-alt" id="install">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="section-title">Installation <span class="accent">guide</span></h2>
+      <p class="section-sub">Get macOS booting on your LOQ 15IRX9.</p>
+    </div>
+    <div class="steps" id="steps">
+      <!-- populated by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- Download -->
+<section class="section" id="download">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="section-title">Download <span class="accent">EFI</span></h2>
+      <p class="section-sub">Grab the ready-made EFI and flash it to your ESP.</p>
+    </div>
+    <div class="download-card">
+      <div class="download-info">
+        <div class="download-title">Lenovo LOQ 15IRX9 OpenCore EFI</div>
+        <div class="download-meta">OpenCore · config.plist · Kexts · ACPI · Drivers</div>
+      </div>
+      <div class="download-actions">
+        <a href="https://github.com/peter14l/Lenovo-LOQ-15IRX9-OpenCore-EFI/archive/refs/heads/main.zip" class="btn btn-primary btn-large">Download ZIP</a>
+        <a href="https://github.com/peter14l/Lenovo-LOQ-15IRX9-OpenCore-EFI" class="btn btn-outline btn-large">GitHub Repo</a>
+      </div>
+      <div class="download-note">Back up your original EFI before flashing. Generate your own SMBIOS serials with GenSMBIOS before using iMessage / iCloud.</div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">LOQ<span>EFI</span></div>
+    <p class="footer-copy">Built for the Lenovo LOQ 15IRX9 / 15IAX9 community. OpenCore EFI, made readable.</p>
+    <div class="footer-links">
+      <a href="https://github.com/peter14l">GitHub</a>
+      <a href="#specs">Specs</a>
+      <a href="#install">Install</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
