@@ -9,7 +9,7 @@ const specs = [
   { k: "Ethernet", v: "Realtek RTL8111/8168 Gigabit", note: "[10ec:8168]" },
   { k: "Wi-Fi", v: "Realtek RTL8852BE", note: "PCIe 802.11ax [10ec:b852]" },
   { k: "Bluetooth", v: "Realtek Bluetooth", note: "Working" },
-  { k: "dGPU", v: "None detected", note: "iGPU-only configuration" },
+  { k: "dGPU", v: "NVIDIA GeForce RTX 3050 6 GB", note: "Not working in macOS · iGPU only" },
 ];
 
 const status = [

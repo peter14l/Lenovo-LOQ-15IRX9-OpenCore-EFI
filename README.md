@@ -42,7 +42,8 @@ CPU:        Intel Core i5-12450HX (Alder Lake-HX)
 iGPU:       Intel UHD Graphics (Alder Lake-S) [8086:468b]
             Subsystem: Lenovo 17aa:3d07
             Metal / QuickSync acceleration working
-dGPU:       None detected (iGPU-only configuration)
+dGPU:       NVIDIA GeForce RTX 3050 6 GB, **not working** in macOS
+            (NVIDIA Turing+/Ada not supported on modern macOS — iGPU only)
 RAM:        16 GB (15 GiB usable)
 Storage:    Micron 2500 512 GB NVMe SSD (MTFDKCD512QGN)
 Audio:      Intel 600 Series HD Audio [8086:7ad0]
@@ -51,7 +52,7 @@ Wi-Fi:      Realtek RTL8852BE PCIe 802.11ax [10ec:b852]
 Bluetooth:  Realtek Bluetooth
 ```
 
-> **Note:** This EFI is built for the iGPU-only configuration. If your unit has a discrete NVIDIA GPU, it is **not** driven by this EFI (macOS does not support NVIDIA Turing+/Ada on modern macOS, and no dGPU was detected on this board).
+> **Note:** This EFI is built for the iGPU-only configuration. Your unit has an **NVIDIA GeForce RTX 3050 6 GB** dGPU, which is **not driven** by this EFI (macOS does not support NVIDIA Turing+/Ada on modern macOS). Only the Intel UHD iGPU is used.
 
 ## EFI layout
 
@@ -120,4 +121,4 @@ MIT. Use at your own risk. Back up your original EFI before flashing.
 
 ## Website
 
-A visual version of this page is hosted in the `website/` folder (and at the repo's GitHub Pages, if enabled): `website/index.html`
+A visual version of this page is hosted at GitHub Pages: https://peter14l.github.io/Lenovo-LOQ-15IRX9-OpenCore-EFI/
