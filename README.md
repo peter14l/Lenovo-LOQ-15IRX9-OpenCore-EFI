@@ -1,6 +1,15 @@
 # Lenovo LOQ 15IRX9 / 15IAX9 — OpenCore EFI
 
+<p align="center">
+  <a href="https://github.com/peter14l/Lenovo-LOQ-15IRX9-OpenCore-EFI"><img src="https://img.shields.io/badge/OpenCore-0.9.x-6366f1?style=for-the-badge" alt="OpenCore"></a>
+  <a href="https://github.com/peter14l/Lenovo-LOQ-15IRX9-OpenCore-EFI"><img src="https://img.shields.io/badge/Hackintosh-macOS-22d3ee?style=for-the-badge" alt="macOS"></a>
+  <a href="https://github.com/peter14l/Lenovo-LOQ-15IRX9-OpenCore-EFI"><img src="https://img.shields.io/badge/Lenovo-LOQ 15IRX9-0b0d10?style=for-the-badge" alt="Lenovo LOQ 15IRX9"></a>
+  <a href="https://github.com/peter14l/Lenovo-LOQ-15IRX9-OpenCore-EFI"><img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="MIT"></a>
+</p>
+
 A ready-to-use OpenCore EFI for the **Lenovo LOQ 15IRX9 / 15IAX9 (83GS)** running macOS.
+
+**Keywords:** Lenovo LOQ 15IRX9 OpenCore EFI, Lenovo LOQ 15IAX9 Hackintosh, LOQ 15IRX9 macOS EFI, Hackintosh Lenovo LOQ, Lenovo LOQ 15IRX9 Wi-Fi Bluetooth, i5-12450HX OpenCore, Lenovo LOQ macOS bootloader
 
 ## What works
 

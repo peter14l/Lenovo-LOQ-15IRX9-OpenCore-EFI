@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://peter14l.github.io/Lenovo-LOQ-15IRX9-OpenCore-EFI/sitemap.xml
