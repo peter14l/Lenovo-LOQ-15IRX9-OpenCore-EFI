@@ -72,9 +72,12 @@ function init() {
 
   const stepsEl = document.getElementById("steps");
   stepsEl.innerHTML = steps.map(s => `
-    <div class="step reveal" data-num="${s.n}">
-      <h3>${s.t}</h3>
-      <p>${s.d}</p>
+    <div class="step reveal">
+      <div class="step-num">${s.n}</div>
+      <div class="step-body">
+        <h3>${s.t}</h3>
+        <p>${s.d}</p>
+      </div>
     </div>
   `).join("");
 }

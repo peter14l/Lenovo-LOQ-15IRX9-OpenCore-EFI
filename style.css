@@ -308,15 +308,13 @@ a { color: inherit; text-decoration: none; }
   background: var(--surface-2);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  padding: 26px 22px 26px 56px;
-  position: relative;
+  padding: 22px;
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
   transition: border-color 250ms, transform 250ms;
 }
-.step::before {
-  content: attr(data-num);
-  position: absolute;
-  top: 22px;
-  left: 18px;
+.step-num {
   width: 30px; height: 30px;
   border-radius: 50%;
   background: var(--accent);
@@ -325,11 +323,13 @@ a { color: inherit; text-decoration: none; }
   font-weight: 700;
   font-size: 0.85rem;
   display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+  margin-top: 4px;
   box-shadow: 0 0 0 8px rgba(99,102,241,0.18);
-  z-index: 2;
 }
-.step h3 { margin-bottom: 10px; font-size: 1.05rem; position: relative; z-index: 1; }
-.step p { font-size: 0.92rem; color: var(--text-muted); line-height: 1.7; position: relative; z-index: 1; }
+.step-body { margin: 0; }
+.step-body h3 { margin: 0 0 6px 0; font-size: 1.05rem; }
+.step-body p { margin: 0; font-size: 0.92rem; color: var(--text-muted); line-height: 1.7; }
 .step:hover { border-color: var(--accent); transform: translateY(-3px); }
 
 /* Download card */
